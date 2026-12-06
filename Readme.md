@@ -82,7 +82,6 @@ Have fun exploring ! **O_oV**<BR><BR>
 - 🪛 [Flipper Anims](https://lotverp.github.io/Flipper-Anims/) - Webtool by [Lotverp](https://github.com/Lotverp)<br>
 &ensp;&ensp; ⮚ Manage dolphin animation themes directly on Flipper<br>
 &ensp;&ensp; ⮚ Install animations directly from a huge already saved & previewed library<br>
-&ensp;&ensp; ⮚ Add you own makings to the library<br>
 &ensp;&ensp; ⮚ Generate anim from GIF<br>
 &ensp;&ensp; ⮚ AI Prompting help to generate your own GIF
 
