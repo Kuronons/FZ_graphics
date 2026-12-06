@@ -76,15 +76,15 @@ Have fun exploring ! **O_oV**<BR><BR>
 
 - 🪛 [Theme Manager](https://lab.flipper.net/apps/theme_manager) - FAP (Flipper Application Package) by Artyom Shivtsov aka [Hoasker](https://github.com/Hoasker)<br>
 &ensp;&ensp; ⮚ Manage dolphin animation themes directly on Flipper<br>
+&ensp;&ensp; ⮚ Supports 3 theme formats: Pack, Anim Pack, and Single Animation<br>
+&ensp;&ensp; ⮚ Auto-backs up, theme info with animation preview (1st frame)
+
+- 🪛 [Flipper Anims](https://lotverp.github.io/Flipper-Anims/) - Webtool by [Lotverp](https://github.com/Lotverp)<br>
+&ensp;&ensp; ⮚ Manage dolphin animation themes directly on Flipper<br>
 &ensp;&ensp; ⮚ Install animations directly from a huge already saved & previewed library<br>
 &ensp;&ensp; ⮚ Add you own makings to the library<br>
 &ensp;&ensp; ⮚ Generate anim from GIF<br>
 &ensp;&ensp; ⮚ AI Prompting help to generate your own GIF
-
-- 🪛 [Flipper Anims](https://lotverp.github.io/Flipper-Anims/) - Webtool by [Lotverp](https://github.com/Lotverp)<br>
-&ensp;&ensp; ⮚ Manage dolphin animation themes directly on Flipper<br>
-&ensp;&ensp; ⮚ Supports 3 theme formats: Pack, Anim Pack, and Single Animation<br>
-&ensp;&ensp; ⮚ Auto-backs up, theme info with animation preview (1st frame)
 
 - 🛠️ [Flipper Zero Animation Manager](https://github.com/Ooggle/FlipperAnimationManager) ✔️ - Application (Linux, Win, Mac) by [Ooggle](https://github.com/Ooggle)<br>
 &ensp;&ensp; ⮚ Preview animations on PC (from .png or .bm files)<br>
